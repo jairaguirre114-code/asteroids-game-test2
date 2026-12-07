@@ -11,3 +11,5 @@ jairjordanaguirre14@gmail.com
 Acceptado 
 # Cambio de Sub Issues Formato de Ingreso de Datos
 Realizado
+# Cambio Sub issues Extension de Horarios 
+Realizado 
