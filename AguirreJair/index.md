@@ -13,3 +13,5 @@ Acceptado
 Realizado
 # Cambio Sub issues Extension de Horarios 
 Realizado 
+# Cambio Sub Issues Plataforma de Mantenimiento 
+Información aceptado
