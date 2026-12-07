@@ -7,5 +7,7 @@ Estudiante
 # correo
 jairjordanaguirre14@gmail.com
 
-# Cambio Sub issut Nota especial 
+# Cambio Sub issues Nota especial 
 Acceptado 
+# Cambio de Sub Issues Formato de Ingreso de Datos
+Realizado
